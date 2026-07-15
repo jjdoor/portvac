@@ -1,0 +1,42 @@
+{
+  "name": "portvac",
+  "version": "0.1.0",
+  "description": "See what's listening on a TCP port and free it - cross-platform, zero dependencies. npx portvac 3000",
+  "bin": {
+    "portvac": "bin/cli.js"
+  },
+  "main": "src/core.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "port",
+    "kill-port",
+    "process",
+    "lsof",
+    "cli",
+    "devtools",
+    "cross-platform",
+    "debugging",
+    "sysadmin",
+    "zero-dependencies"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jjdoor/portvac.git"
+  },
+  "homepage": "https://github.com/jjdoor/portvac#readme",
+  "bugs": {
+    "url": "https://github.com/jjdoor/portvac/issues"
+  }
+}
